@@ -8,6 +8,7 @@ public abstract class UtilizadorRegistado{
     public UtilizadorRegistado(String email, String nome, String password) {
         this.email = email;
         this.nome = nome;
+        //teste
         this.password = password;
     }
 
